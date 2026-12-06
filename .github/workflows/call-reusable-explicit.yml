@@ -1,0 +1,9 @@
+name: 073 Reusable Explicit Secret (bare @main)
+on: [workflow_dispatch]
+
+jobs:
+  bare-explicit:
+    name: TEST bare @main + EXPLICIT PROD_SECRET
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@main
+    secrets:
+      PROD_SECRET: ${{ secrets.CALLER_SECRET }}
