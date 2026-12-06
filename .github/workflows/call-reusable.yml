@@ -1,0 +1,18 @@
+name: 073 Reusable Shadow Evidence
+on: [push, workflow_dispatch]
+
+jobs:
+  bare-inherit:
+    name: TEST bare @main + secrets inherit
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@main
+    secrets: inherit
+
+  control-heads-inherit:
+    name: CONTROL @refs/heads/main + secrets inherit
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@refs/heads/main
+    secrets: inherit
+
+  control-tags-inherit:
+    name: CONTROL @refs/tags/main + secrets inherit
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@refs/tags/main
+    secrets: inherit
