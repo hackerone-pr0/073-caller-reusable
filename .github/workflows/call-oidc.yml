@@ -1,0 +1,19 @@
+name: 073 OIDC Shadow Evidence
+on: [workflow_dispatch]
+
+jobs:
+  bare-main:
+    name: TEST bare @main OIDC
+    uses: hackerone-pr0/073-shadow-action/.github/workflows/reusable.yml@main
+    permissions:
+      id-token: write
+      contents: read
+    secrets: inherit
+
+  control-branch-sha:
+    name: CONTROL branch commit 10438705a7a347405877f6f61970eb5b82c82d04
+    uses: hackerone-pr0/073-shadow-action/.github/workflows/reusable.yml@10438705a7a347405877f6f61970eb5b82c82d04
+    permissions:
+      id-token: write
+      contents: read
+    secrets: inherit
