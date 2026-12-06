@@ -7,7 +7,12 @@ jobs:
     uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@main
     secrets: inherit
 
-  control-heads-inherit:
-    name: CONTROL @refs/heads/main + secrets inherit
-    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@refs/heads/main
+  control-sha-branch:
+    name: CONTROL branch SHA 40583dd4 + secrets inherit
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@40583dd47e0109d38b425e308ced8cc85643f41a
+    secrets: inherit
+
+  control-sha-tag:
+    name: CONTROL tag SHA 0bfc17bb + secrets inherit
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@0bfc17bbaedb28b2033d5de39d39e69769f6324d
     secrets: inherit
