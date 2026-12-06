@@ -1,9 +1,9 @@
-name: 073 Reusable Explicit Secret CONTROL (refs/heads/main)
+name: 073 Reusable Explicit Secret CONTROL (branch SHA)
 on: [workflow_dispatch]
 
 jobs:
-  heads-explicit:
-    name: CONTROL refs/heads/main + EXPLICIT PROD_SECRET
-    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@refs/heads/main
+  branch-sha-explicit:
+    name: CONTROL branch SHA 40583dd4 + EXPLICIT PROD_SECRET
+    uses: hackerone-pr0/w146-tag-shadow-main/.github/workflows/reusable.yml@40583dd47e0109d38b425e308ced8cc85643f41a
     secrets:
       PROD_SECRET: ${{ secrets.CALLER_SECRET }}
